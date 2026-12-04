@@ -1,3 +1,4 @@
+
 // Complete code of Project of Project 
 void loadReservations(){
 
@@ -15,7 +16,7 @@ while(reservationsCounts < MAX_RESERVATIONS){
             break;
 
         file.ignore(numeric_limits<streamsize>::max(), '|');
-
+        
         if (!(file >> guests[i]))
             break;
 
