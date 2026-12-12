@@ -143,3 +143,65 @@ void updatePrice (){
     saveFoodData();
     cout<< " Price updated successfully. "<<endl;
 }
+// Declaring function which will update the price the price of product.
+void updatePrice() {
+    displayInventory();
+
+    int number, newPrice;
+    cout << "Enter food number to update: ";
+    cin >> number;
+
+    if (number < 1 || number > foodCount) {
+        cout << "Invalid food number."<<endl;
+    return;
+    }
+
+    cout << "Enter new price: ";
+    cin >> newPrice;
+
+    if (newPrice < 0) {
+        cout << "Price cannot be negative."<<endl;
+    return;
+    }
+    foodPrices[number - 1] = newPrice;
+    saveFoodData();
+    cout << "Price updated successfully."<<endl;
+}
+// Declaring function which will be able to add stocks.
+void addStock() {
+    displayInventory();
+
+    int number, quantity;
+    cout << "Enter food number: ";
+    cin >> number;
+
+    if (number < 1 || number > foodCount) {
+        cout << "Invalid food number.\n";
+        return;
+    }
+    cout << "Enter quantity to add: ";
+    cin >> quantity;
+    if (quantity <= 0) {
+        cout << "Quantity must be greater than zero.\n";
+        return;
+    }
+    foodStock[number - 1] += quantity;
+    saveFoodData();
+    cout << "Stock updated successfully.\n";
+}
+
+void viewOrderHistory() {
+    ifstream file("order_history.txt");
+
+    if (!file) {
+        cout << "No order history is available yet.\n";
+        return;
+    }
+    cout << "\n------------ ORDER HISTORY ------------\n";
+    string line;
+
+    while (getline(file, line)) {
+        cout << line << "\n";
+    }
+    file.close();
+}
