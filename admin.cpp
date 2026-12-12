@@ -71,3 +71,75 @@ void loadFoodData(){
     }
     file.close();
 }
+// Declaring function which display inventory 
+void displayInventory(){
+    cout << "\n ------- Inventory --------"<<endl;
+    cout << left << setw(5) << "No."
+    << setw(22) << "Food"
+    << setw(16) << "Category"
+    << setw(12) << "Price"
+    << "Stock"<<endl;
+    for ( int i = 0; i<foodCount; i++){
+        cout << left << setw(5) << i+1
+             << setw(22) << foodNames[i]
+             << setw(16) << foodCategories[i]
+             << setw(12) << foodPrices[i]
+             << foodStock[i];
+        if (foodStock[i] <= 5){
+            cout<<" ** LOW STOCK ** ";
+        }
+        cout<<endl;
+    }
+
+}
+// Now declaring function of adding food in the inventory 
+void addFood(){
+    if (foodCount >= 50){
+        cout<<" Food menu is full."<<endl;
+        return;
+    }
+    cin.ignore();
+    cout<<" Enter food name: ";
+    getline(cin, foodNames[foodCount]);
+    
+    cout << " Enter category (e.g. FastFood, Drinks ): ";
+    getline(cin, foodCategories[foodCount]);
+
+    cout << " Enter price: ";
+    cin >> foodPrices[foodCount];
+    cout << " Enter stock quantity: ";
+    cin >> foodStock[foodCount];
+
+    if (foodPrices[foodCount] < 0 || foodStock[foodCount] < 0){
+        cout << " Price and stock cannot be negative. Food was not added. " << endl;
+        return;
+    }
+
+    foodCount++;
+    saveFoodData();
+    cout << " Food item added sunccessfully. "<<endl;
+}
+
+// declaring function which update prices of food.
+void updatePrice (){
+    displayInventory();
+    int number, newPrice;
+    cout << "Enter food number to update: ";
+    cin >> number;
+     if (number < 1 || number > foodCount){
+        cout << " Invalid food number. "<<endl;
+        return;
+     }
+
+    cout << "Enter new price: ";
+    cin >> newPrice;
+
+    if (newPrice < 0){
+        cout<<" Price cannot be negative. "<<endl;
+        return;
+    }
+
+    foodPrices[number - 1] = newPrice;
+    saveFoodData();
+    cout<< " Price updated successfully. "<<endl;
+}
