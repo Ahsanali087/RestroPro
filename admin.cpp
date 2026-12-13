@@ -187,7 +187,6 @@ void adminPanel() {
     bool accessGranted = false;
 
     cout << "\n========== ADMIN LOGIN ==========\n";
-
     for (int attempt = 1; attempt <= 3; attempt++) {
         cout << "Enter admin password: ";
         cin >> enteredPassword;
