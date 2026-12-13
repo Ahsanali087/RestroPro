@@ -3,7 +3,6 @@
 #include <string>
 #include <iomanip>
 using namespace std;
-// Shared food data is defined exactly once in main.cpp 
 
 string foodNames[50];
 string foodCategories[50];
@@ -28,7 +27,7 @@ void saveFoodData(){
 void loadFoodData(){
     ifstream file("menu.txt");
     if (!file){
-        // create a starter menu the first time the program runs 
+        //s  creating a starter menu for the first time program runs
         foodNames[0] = "Burger";
         foodCategories[0] = "FastFood";
         foodPrices[0] = 450;
@@ -90,7 +89,7 @@ void displayInventory(){
         cout<<endl;
     }
 }
-// Now declaring function of adding food in the inventory 
+// declaring function of adding food in the inventory 
 void addFood(){
     if (foodCount >= 50){
         cout<<" Food menu is full."<<endl;
@@ -100,7 +99,7 @@ void addFood(){
     cout<<" Enter food name: ";
     getline(cin, foodNames[foodCount]);
     
-    cout << " Enter category (e.g. FastFood, Drinks ): ";
+    cout << " Enter category: ";
     getline(cin, foodCategories[foodCount]);
 
     cout << " Enter price: ";
@@ -122,7 +121,7 @@ void addFood(){
 void updatePrice (){
     displayInventory();
     int number, newPrice;
-    cout << "Enter food number to update: ";
+    cout << "Enter food number : ";
     cin >> number;
      if (number < 1 || number > foodCount){
         cout << " Invalid food number. "<<endl;
