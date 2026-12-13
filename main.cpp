@@ -34,10 +34,10 @@ int main() {
         adminPanel();
         break;
     case 0:
-        cout << "Thank you for using RestroPro! "<<endl;
+        cout << "Thank you for using RestroPro! " <<endl;
         break;
         default:
-        cout << "Invalid choice. Try again."<<endl;
+        cout << "Invalid choice. Try again." <<endl;
         }
     } while (choice != 0);
 
