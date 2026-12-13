@@ -26,6 +26,10 @@ int calculateSubtotal(int cart[][2], int row, int count) {
     return (foodPrices[foodIndex] * quantity)
            + calculateSubtotal(cart, row + 1, count);
 }
+// Reduce food stock using a pointer
+void reduceStock(int *stock, int quantity) {
+    *stock = *stock - quantity;
+}
 
 void displayCustomerMenu() {
     cout << "\n--------------- FOOD MENU ---------------\n";
@@ -153,6 +157,12 @@ void placeOrder() {
         int index = cart[i][0];
         foodStock[index] -= cart[i][1];
     }
+    // Reduces stock using pointers after order confirmation
+for (int i = 0; i < cartCount; i++) {
+    int index = cart[i][0];
+
+    reduceStock(&foodStock[index], cart[i][1]);
+}
     saveFoodData();
 
     //  for Save receipt
