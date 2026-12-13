@@ -20,14 +20,13 @@ void saveFoodData(){
         file << foodNames[i] << "|"
              << foodCategories[i] << "|"
              << foodPrices[i] << "|"
-             << foodStock[i] << "\n";
+             << foodStock[i] << endl;
     }
     file.close();
 }
 
 void loadFoodData(){
     ifstream file("menu.txt");
-
     if (!file){
         // create a starter menu the first time the program runs 
         foodNames[0] = "Burger";
@@ -90,7 +89,6 @@ void displayInventory(){
         }
         cout<<endl;
     }
-
 }
 // Now declaring function of adding food in the inventory 
 void addFood(){
@@ -120,7 +118,7 @@ void addFood(){
     cout << " Food item added sunccessfully. "<<endl;
 }
 
-// declaring function which update prices of food.
+// Declaring function which will update the price the price of product
 void updatePrice (){
     displayInventory();
     int number, newPrice;
@@ -143,30 +141,7 @@ void updatePrice (){
     saveFoodData();
     cout<< " Price updated successfully. "<<endl;
 }
-// Declaring function which will update the price the price of product.
-void updatePrice() {
-    displayInventory();
 
-    int number, newPrice;
-    cout << "Enter food number to update: ";
-    cin >> number;
-
-    if (number < 1 || number > foodCount) {
-        cout << "Invalid food number."<<endl;
-    return;
-    }
-
-    cout << "Enter new price: ";
-    cin >> newPrice;
-
-    if (newPrice < 0) {
-        cout << "Price cannot be negative."<<endl;
-    return;
-    }
-    foodPrices[number - 1] = newPrice;
-    saveFoodData();
-    cout << "Price updated successfully."<<endl;
-}
 // Declaring function which will be able to add stocks.
 void addStock() {
     displayInventory();
@@ -176,32 +151,94 @@ void addStock() {
     cin >> number;
 
     if (number < 1 || number > foodCount) {
-        cout << "Invalid food number.\n";
+        cout << "Invalid food number."<<endl;
         return;
     }
     cout << "Enter quantity to add: ";
     cin >> quantity;
     if (quantity <= 0) {
-        cout << "Quantity must be greater than zero.\n";
+        cout << "Quantity must be greater than zero."<<endl;
         return;
     }
     foodStock[number - 1] += quantity;
     saveFoodData();
-    cout << "Stock updated successfully.\n";
+    cout << "Stock updated successfully."<<endl;
 }
 
 void viewOrderHistory() {
     ifstream file("order_history.txt");
 
     if (!file) {
-        cout << "No order history is available yet.\n";
+        cout << "No order history is available yet."<<endl;
         return;
     }
     cout << "\n------------ ORDER HISTORY ------------\n";
     string line;
 
     while (getline(file, line)) {
-        cout << line << "\n";
+        cout << line << endl; 
     }
     file.close();
+}
+void adminPanel() {
+    // Change this password before submitting your project.
+    const string ADMIN_PASSWORD = "1234";
+    string enteredPassword;
+    bool accessGranted = false;
+
+    cout << "\n========== ADMIN LOGIN ==========\n";
+
+    for (int attempt = 1; attempt <= 3; attempt++) {
+        cout << "Enter admin password: ";
+        cin >> enteredPassword;
+
+        if (enteredPassword == ADMIN_PASSWORD) {
+            accessGranted = true;
+            break;
+        }
+        cout << "Incorrect password. Attempts remaining: " << 3 - attempt << endl;
+    }
+    if (!accessGranted) {
+        cout << "Access denied. Returning to main menu."<<endl;
+        return;
+    }
+    cout << "Login successful. Welcome, Admin!"<<endl;
+    int choice;
+    do {
+        cout << "\n=============== ADMIN PANEL ===============\n";
+        cout << "1. View Inventory "<<endl;
+        cout << "2. Add New Food "<<endl;
+        cout << "3. Update Food Price"<<endl;
+        cout << "4. Add Stock "<<endl;
+        cout << "5. View Order History "<<endl;
+        cout << "6. View Reservations "<<endl;
+        cout << "0. Back to Main Menu "<<endl;
+        cout << "Enter your choice: ";
+        cin >> choice;
+
+     switch (choice) {
+         case 1:
+            displayInventory();
+            break;
+         case 2:
+            addFood();
+            break;
+         case 3:
+            updatePrice();
+            break;
+         case 4:
+            addStock();
+            break;
+         case 5:
+            viewOrderHistory();
+            break;
+         case 6:
+            viewReservations();
+            break;
+         case 0:
+             break;
+            default:
+            cout << "Invalid choice.\n";
+        }
+    } while (choice != 0);
 }
