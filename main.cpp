@@ -1,5 +1,6 @@
 #include <iostream>
 #include <string>
+#include <cstdlib>
 using namespace std;
 
 void customerPanel();
@@ -15,6 +16,7 @@ int main() {
     loadFoodData();
     loadReservationData();
     do {
+     system("cls");
     cout << "\n========== RESTROPRO ==========\n";
     cout << "1. Customer Panel"<<endl;
     cout << "2. Table Reservation "<<endl;

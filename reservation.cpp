@@ -1,6 +1,7 @@
 #include <iostream>
 #include <fstream>
 #include <string>
+#include <cstdlib>
 using namespace std;
 
 const int MAX_RESERVATIONS = 100;
@@ -91,7 +92,6 @@ bool isValidTime(string time) {
            minute >= 0 && minute <= 59;
 }
 
-// Pakistani mobile number: 11 digits, beginning with 03.
 bool isValidMobile(string phone) {
     return phone.length() == 11 &&
            phone[0] == '0' &&
@@ -152,7 +152,7 @@ void saveReservationData() {
              << reservationTimes[i] << "|"
              << reservationGuests[i] << " "
              << reservationTables[i] << " "
-             << reservationStatus[i] << "\n";
+             << reservationStatus[i] << endl;
     }
 
     file.close();
@@ -172,7 +172,7 @@ bool isTableAvailable(int table, string date, string time) {
 
 void makeReservation() {
     if (reservationCount >= MAX_RESERVATIONS) {
-        cout << "Reservation limit reached.\n";
+        cout << "Reservation limit reached. "<<endl;
         return;
     }
 
@@ -188,7 +188,7 @@ void makeReservation() {
     getline(cin, phone);
 
     if (!isValidMobile(phone)) {
-        cout << "Invalid mobile number. Enter exactly 11 digits starting with 03.\n";
+        cout << "Invalid mobile number. Enter exactly 11 digits starting with 03. "<<endl;
         return;
     }
 
@@ -196,7 +196,7 @@ void makeReservation() {
     getline(cin, date);
 
     if (!isValidDate(date)) {
-        cout << "Invalid date. Use DD-MM-YYYY, a real calendar date, and year 2026 or later.\n";
+        cout << "Invalid date. Use DD-MM-YYYY, a real calendar date, and year 2026 or later."<<endl;
         return;
     }
 
@@ -204,7 +204,7 @@ void makeReservation() {
     getline(cin, time);
 
     if (!isValidTime(time)) {
-        cout << "Invalid time. Use 00:00 to 23:59 in HH:MM format.\n";
+        cout << "Invalid time. Use 00:00 to 23:59 in HH:MM format."<<endl;
         return;
     }
 
@@ -212,24 +212,23 @@ void makeReservation() {
     cin >> guests;
 
     if (guests <= 0) {
-        cout << "Number of guests must be greater than zero.\n";
+        cout << "Number of guests must be greater than zero."<<endl;
         return;
     }
 
-    cout << "Available tables are numbered 1 to 10.\n";
+    cout << "Available tables are numbered 1 to 10."<<endl;
     cout << "Choose table number: ";
     cin >> table;
 
     if (table < 1 || table > 10) {
-        cout << "Invalid table number.\n";
+        cout << "Invalid table number. "<<endl;
         return;
     }
 
     if (!isTableAvailable(table, date, time)) {
-        cout << "This table is already reserved for that date and time.\n";
+        cout << "This table is already reserved for that date and time."<<endl;
         return;
     }
-
     int newID = 1001;
     for (int i = 0; i < reservationCount; i++) {
         if (reservationIDs[i] >= newID) {
@@ -250,12 +249,12 @@ void makeReservation() {
     saveReservationData();
 
     cout << "\nReservation confirmed!\n";
-    cout << "Your reservation ID is: " << newID << "\n";
+    cout << "Your reservation ID is: " << newID << endl;
 }
 
 void viewReservations() {
     if (reservationCount == 0) {
-        cout << "No reservations found.\n";
+        cout << "No reservations found. "<<endl;
         return;
     }
 
@@ -268,7 +267,7 @@ void viewReservations() {
              << " | Time: " << reservationTimes[i]
              << " | Guests: " << reservationGuests[i]
              << " | Table: " << reservationTables[i]
-             << " | Status: " << reservationStatus[i] << "\n";
+             << " | Status: " << reservationStatus[i] << endl;
     }
 }
 
@@ -282,40 +281,41 @@ void cancelReservation() {
             reservationStatus[i] == "Active") {
             reservationStatus[i] = "Cancelled";
             saveReservationData();
-            cout << "Reservation cancelled successfully.\n";
+            cout << "Reservation cancelled successfully. "<<endl;
             return;
         }
     }
 
-    cout << "Active reservation with that ID was not found.\n";
+    cout << "Active reservation with that ID was not found. "<<endl;
 }
 
 void reservationPanel() {
     int choice;
 
     do {
-        cout << "\n========== RESERVATION PANEL ==========\n";
-        cout << "1. Make Reservation\n";
-        cout << "2. View Reservations\n";
-        cout << "3. Cancel Reservation\n";
-        cout << "0. Back to Main Menu\n";
-        cout << "Enter your choice: ";
-        cin >> choice;
+    system("cls");
+    cout << "\n========== RESERVATION PANEL ==========\n";
+    cout << "1. Make Reservation "<<endl;
+    cout << "2. View Reservations "<<endl;
+    cout << "3. Cancel Reservation "<<endl;
+    cout << "0. Back to Main Menu "<<endl;
+    cout << "Enter your choice: ";
+    cin >> choice;
 
-        switch (choice) {
-            case 1:
-                makeReservation();
-                break;
-            case 2:
-                viewReservations();
-                break;
-            case 3:
-                cancelReservation();
-                break;
-            case 0:
-                break;
-            default:
-                cout << "Invalid choice.\n";
+    switch (choice) {
+    case 1:
+        makeReservation();
+        break;
+    case 2:
+        viewReservations();
+         break;
+        case 3:
+        cancelReservation();
+        break;
+    case 0:
+        break;
+    default:
+        cout << "Invalid choice.\n";
         }
     } while (choice != 0);
 }

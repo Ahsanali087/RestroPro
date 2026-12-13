@@ -1,0 +1,8 @@
+========== RESTROPRO RECEIPT ==========
+Zinger Burger  x 1 = Rs. 200
+Cold Drink x 1 = Rs. 80
+Subtotal: Rs. 280
+Discount: Rs. 0
+Final Bill: Rs. 280
+=======================================
+

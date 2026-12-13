@@ -2,6 +2,7 @@
 #include <fstream>
 #include <string>
 #include <iomanip>
+#include <cstdlib>
 using namespace std;
 
 string foodNames[50];
@@ -89,6 +90,10 @@ void displayInventory(){
         cout<<endl;
     }
 }
+// Update food price using a pointer
+void changePrice(int *price, int newPrice) {
+    *price = newPrice;
+}
 // declaring function of adding food in the inventory 
 void addFood(){
     if (foodCount >= 50){
@@ -136,7 +141,7 @@ void updatePrice (){
         return;
     }
 
-    foodPrices[number - 1] = newPrice;
+    changePrice(&foodPrices[number - 1], newPrice);
     saveFoodData();
     cout<< " Price updated successfully. "<<endl;
 }
