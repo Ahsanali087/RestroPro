@@ -6,3 +6,10 @@ Discount: Rs. 0
 Final Bill: Rs. 280
 =======================================
 
+========== RESTROPRO RECEIPT ==========
+Zinger Burger x 2 = Rs. 400
+Subtotal: Rs. 400
+Discount: Rs. 0
+Final Bill: Rs. 400
+=======================================
+

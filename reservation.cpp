@@ -283,7 +283,6 @@ void reservationPanel() {
     int choice;
 
     do {
-    system("cls");
     cout << "\n========== RESERVATION PANEL ==========\n";
     cout << "1. Make Reservation "<<endl;
     cout << "2. View Reservations "<<endl;
