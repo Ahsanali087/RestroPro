@@ -15,7 +15,7 @@ int foodCount = 0;
 void viewReservations();
 
 void saveFoodData(){
-    ofstream file("menu.txt", ios::app );
+    ofstream file("menu.txt");
     for (int i = 0; i<foodCount; i++){
     file << foodNames[i] << "|"
         << foodCategories[i] << "|"
