@@ -59,15 +59,6 @@ bool isValidDate(string date) {
         31, 28, 31, 30, 31, 30,
         31, 31, 30, 31, 30, 31
     };
-
-    // Leap year: divisible by 400, or divisible by 4 but not 100.
-    bool leapYear = (year % 400 == 0) ||
-                    (year % 4 == 0 && year % 100 != 0);
-
-    if (leapYear) {
-        daysInMonth[1] = 29;
-    }
-
     return day <= daysInMonth[month - 1];
 }
 
@@ -89,53 +80,52 @@ bool isValidTime(string time) {
     int minute = stoi(minuteText);
 
     return hour >= 0 && hour <= 23 &&
-           minute >= 0 && minute <= 59;
+      minute >= 0 && minute <= 59;
 }
 
 bool isValidMobile(string phone) {
     return phone.length() == 11 &&
-           phone[0] == '0' &&
-           phone[1] == '3' &&
-           containsOnlyDigits(phone);
+    phone[0] == '0' &&
+    phone[1] == '3' &&
+    containsOnlyDigits(phone);
 }
 
 void loadReservationData() {
     reservationCount = 0;
     ifstream file("reservations.txt");
 
-    if (!file) {
+if (!file) {
         return;
     }
 
-    while (reservationCount < MAX_RESERVATIONS) {
-        int id, guests, table;
-        string name, phone, date, time, status;
+ while (reservationCount < MAX_RESERVATIONS) {
+ int id, guests, table;
+    string name, phone, date, time, status;
 
-        if (!(file >> id)) {
-            break;
-        }
+  if (!(file >> id)) {
+        break;
+    }
+    file.ignore();
+    getline(file, name, '|');
+    getline(file, phone, '|');
+    getline(file, date, '|');
+    getline(file, time, '|');
 
-        file.ignore();
-        getline(file, name, '|');
-        getline(file, phone, '|');
-        getline(file, date, '|');
-        getline(file, time, '|');
+    if (!(file >> guests)) break;
+    file.ignore();
+    if (!(file >> table)) break;
+    file.ignore();
+    getline(file, status);
 
-        if (!(file >> guests)) break;
-        file.ignore();
-        if (!(file >> table)) break;
-        file.ignore();
-        getline(file, status);
-
-        reservationIDs[reservationCount] = id;
-        reservationNames[reservationCount] = name;
-        reservationPhones[reservationCount] = phone;
-        reservationDates[reservationCount] = date;
-        reservationTimes[reservationCount] = time;
-        reservationGuests[reservationCount] = guests;
-        reservationTables[reservationCount] = table;
-        reservationStatus[reservationCount] = status;
-        reservationCount++;
+    reservationIDs[reservationCount] = id;
+    reservationNames[reservationCount] = name;
+    reservationPhones[reservationCount] = phone;
+    reservationDates[reservationCount] = date;
+    reservationTimes[reservationCount] = time;
+    reservationGuests[reservationCount] = guests;
+    reservationTables[reservationCount] = table;
+    reservationStatus[reservationCount] = status;
+    reservationCount++;
     }
 
     file.close();
@@ -144,15 +134,15 @@ void loadReservationData() {
 void saveReservationData() {
     ofstream file("reservations.txt");
 
-    for (int i = 0; i < reservationCount; i++) {
-        file << reservationIDs[i] << " "
-             << reservationNames[i] << "|"
-             << reservationPhones[i] << "|"
-             << reservationDates[i] << "|"
-             << reservationTimes[i] << "|"
-             << reservationGuests[i] << " "
-             << reservationTables[i] << " "
-             << reservationStatus[i] << endl;
+for (int i = 0; i < reservationCount; i++) {
+    file << reservationIDs[i] << " "
+         << reservationNames[i] << "|"
+         << reservationPhones[i] << "|"
+         << reservationDates[i] << "|"
+         << reservationTimes[i] << "|"
+         << reservationGuests[i] << " "
+         << reservationTables[i] << " "
+         << reservationStatus[i] << endl;
     }
 
     file.close();
@@ -260,14 +250,14 @@ void viewReservations() {
 
     cout << "\n------------- RESERVATIONS -------------\n";
     for (int i = 0; i < reservationCount; i++) {
-        cout << "ID: " << reservationIDs[i]
-             << " | Name: " << reservationNames[i]
-             << " | Phone: " << reservationPhones[i]
-             << " | Date: " << reservationDates[i]
-             << " | Time: " << reservationTimes[i]
-             << " | Guests: " << reservationGuests[i]
-             << " | Table: " << reservationTables[i]
-             << " | Status: " << reservationStatus[i] << endl;
+    cout << "ID: " << reservationIDs[i]
+     << " | Name: " << reservationNames[i]
+     << " | Phone: " << reservationPhones[i]
+     << " | Date: " << reservationDates[i]
+     << " | Time: " << reservationTimes[i]
+     << " | Guests: " << reservationGuests[i]
+     << " | Table: " << reservationTables[i]
+     << " | Status: " << reservationStatus[i] << endl;
     }
 }
 
@@ -276,16 +266,16 @@ void cancelReservation() {
     cout << "Enter reservation ID to cancel: ";
     cin >> id;
 
-    for (int i = 0; i < reservationCount; i++) {
-        if (reservationIDs[i] == id &&
-            reservationStatus[i] == "Active") {
-            reservationStatus[i] = "Cancelled";
-            saveReservationData();
-            cout << "Reservation cancelled successfully. "<<endl;
+for (int i = 0; i < reservationCount; i++) {
+    if (reservationIDs[i] == id &&
+    reservationStatus[i] == "Active")
+    {
+    reservationStatus[i] = "Cancelled";
+        saveReservationData();
+        cout << "Reservation cancelled successfully. "<<endl;
             return;
         }
     }
-
     cout << "Active reservation with that ID was not found. "<<endl;
 }
 

@@ -25,3 +25,900 @@ Chicken Shawarma |Fast Food|250|20
 Chicken Roll |Fast Food|250|20
 Cold Drink|Drinks |80|24
 Special Chai |Drinks |100|20
+Zinger Burger |Burgers|200|30
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|25
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|25
+Special Chai |Drinks |100|20
+Zinger Burger |Burgers|200|29
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|24
+Special Chai |Drinks |100|20
+0||0|0
+Zinger Burger |Burgers|200|30
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|25
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|25
+Special Chai |Drinks |100|20
+Zinger Burger |Burgers|200|29
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|24
+Special Chai |Drinks |100|20
+0||0|0
+||0|0
+Zinger Burger |Burgers|200|30
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|25
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|25
+Special Chai |Drinks |100|20
+Zinger Burger |Burgers|200|29
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|24
+Special Chai |Drinks |100|20
+0||0|0
+||0|0
+||0|0
+Zinger Burger |Burgers|200|30
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|25
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|25
+Special Chai |Drinks |100|20
+Zinger Burger |Burgers|200|29
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|24
+Special Chai |Drinks |100|20
+0||0|0
+||0|0
+||0|0
+||0|0
+Zinger Burger |Burgers|200|30
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|25
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|25
+Special Chai |Drinks |100|20
+Zinger Burger |Burgers|200|29
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|24
+Special Chai |Drinks |100|20
+0||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+Zinger Burger |Burgers|200|30
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|25
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|25
+Special Chai |Drinks |100|20
+Zinger Burger |Burgers|200|29
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|24
+Special Chai |Drinks |100|20
+0||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+Zinger Burger |Burgers|200|30
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|25
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|25
+Special Chai |Drinks |100|20
+Zinger Burger |Burgers|200|29
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|24
+Special Chai |Drinks |100|20
+0||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+Zinger Burger |Burgers|200|30
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|25
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|25
+Special Chai |Drinks |100|20
+Zinger Burger |Burgers|200|29
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|24
+Special Chai |Drinks |100|20
+0||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+Zinger Burger |Burgers|200|30
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|25
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|25
+Special Chai |Drinks |100|20
+Zinger Burger |Burgers|200|29
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|24
+Special Chai |Drinks |100|20
+0||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+Zinger Burger |Burgers|200|30
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|25
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|25
+Special Chai |Drinks |100|20
+Zinger Burger |Burgers|200|29
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|24
+Special Chai |Drinks |100|20
+0||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+Zinger Burger |Burgers|200|30
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|25
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|25
+Special Chai |Drinks |100|20
+Zinger Burger |Burgers|200|29
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|24
+Special Chai |Drinks |100|20
+0||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+Zinger Burger |Burgers|200|30
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|25
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|25
+Special Chai |Drinks |100|20
+Zinger Burger |Burgers|200|29
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|24
+Special Chai |Drinks |100|20
+0||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+Zinger Burger |Burgers|200|30
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|25
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|25
+Special Chai |Drinks |100|20
+Zinger Burger |Burgers|200|29
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|24
+Special Chai |Drinks |100|20
+0||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+Zinger Burger |Burgers|200|30
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|25
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|25
+Special Chai |Drinks |100|20
+Zinger Burger |Burgers|200|29
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|24
+Special Chai |Drinks |100|20
+0||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+Zinger Burger |Burgers|200|30
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|25
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|25
+Special Chai |Drinks |100|20
+Zinger Burger |Burgers|200|29
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|24
+Special Chai |Drinks |100|20
+0||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+Zinger Burger |Burgers|200|30
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|25
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|25
+Special Chai |Drinks |100|20
+Zinger Burger |Burgers|200|29
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|24
+Special Chai |Drinks |100|20
+0||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+Zinger Burger |Burgers|200|30
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|25
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|25
+Special Chai |Drinks |100|20
+Zinger Burger |Burgers|200|29
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|24
+Special Chai |Drinks |100|20
+0||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+Zinger Burger |Burgers|200|30
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|25
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|25
+Special Chai |Drinks |100|20
+Zinger Burger |Burgers|200|29
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|24
+Special Chai |Drinks |100|20
+0||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+Zinger Burger |Burgers|200|30
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|25
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|25
+Special Chai |Drinks |100|20
+Zinger Burger |Burgers|200|29
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|24
+Special Chai |Drinks |100|20
+0||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+Zinger Burger |Burgers|200|30
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|25
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|25
+Special Chai |Drinks |100|20
+Zinger Burger |Burgers|200|29
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|24
+Special Chai |Drinks |100|20
+0||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+Zinger Burger |Burgers|200|30
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|25
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|25
+Special Chai |Drinks |100|20
+Zinger Burger |Burgers|200|29
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|24
+Special Chai |Drinks |100|20
+0||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+Zinger Burger |Burgers|200|30
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|25
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|25
+Special Chai |Drinks |100|20
+Zinger Burger |Burgers|200|29
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|24
+Special Chai |Drinks |100|20
+0||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+Zinger Burger |Burgers|200|30
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|25
+Zinger Burger |Burgers|200|30
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|25
+Special Chai |Drinks |100|20
+Zinger Burger |Burgers|200|29
+Pizza |Pizza|450|20
+Chicken Shawarma |Fast Food|250|20
+Chicken Roll |Fast Food|250|20
+Cold Drink|Drinks |80|24
+Special Chai |Drinks |100|20
+0||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0
+||0|0

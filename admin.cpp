@@ -17,10 +17,10 @@ void viewReservations();
 void saveFoodData(){
     ofstream file("menu.txt", ios::app );
     for (int i = 0; i<foodCount; i++){
-        file << foodNames[i] << "|"
-             << foodCategories[i] << "|"
-             << foodPrices[i] << "|"
-             << foodStock[i] << endl;
+    file << foodNames[i] << "|"
+        << foodCategories[i] << "|"
+        << foodPrices[i] << "|"
+        << foodStock[i] << endl;
     }
     file.close();
 }
@@ -28,29 +28,29 @@ void saveFoodData(){
 void loadFoodData(){
     ifstream file("menu.txt");
     if (!file){
-        //s  creating a starter menu for the first time program runs
-        foodNames[0] = "Burger";
-        foodCategories[0] = "FastFood";
-        foodPrices[0] = 450;
-        foodStock[0] = 20;
+        // creating a starter menu for the first time program runs
+    foodNames[0] = "Burger";
+    foodCategories[0] = "FastFood";
+    foodPrices[0] = 450;
+    foodStock[0] = 20;
 
-        foodNames[1] = "Pizza";
-        foodCategories[1] = "FastFood";
-        foodPrices[1] = 1200;
-        foodStock[1] = 10;
+    foodNames[1] = "Pizza";
+    foodCategories[1] = "FastFood";
+    foodPrices[1] = 1200;
+    foodStock[1] = 10;
 
-        foodNames[2] = "Fries";
-        foodCategories[2] = "Snacks";
-        foodPrices[2] = 200;
-        foodStock[2] = 30;
+    foodNames[2] = "Fries";
+    foodCategories[2] = "Snacks";
+    foodPrices[2] = 200;
+    foodStock[2] = 30;
 
-        foodNames[3] = "Sandwich";
-        foodCategories[3] = "Snacks";
-        foodPrices[3] = 350;
-        foodStock[3] = 15;
+    foodNames[3] = "Sandwich";
+    foodCategories[3] = "Snacks";
+    foodPrices[3] = 350;
+    foodStock[3] = 15;
 
-        foodCount = 4;
-        saveFoodData();
+    foodCount = 4;
+    saveFoodData();
         return;
     }
     while (foodCount < 50 ){
@@ -79,12 +79,12 @@ void displayInventory(){
     << setw(12) << "Price"
     << "Stock"<<endl;
     for ( int i = 0; i<foodCount; i++){
-        cout << left << setw(5) << i+1
-             << setw(22) << foodNames[i]
-             << setw(16) << foodCategories[i]
-             << setw(12) << foodPrices[i]
-             << foodStock[i];
-        if (foodStock[i] <= 5){
+    cout << left << setw(5) << i+1
+         << setw(22) << foodNames[i]
+         << setw(16) << foodCategories[i]
+         << setw(12) << foodPrices[i]
+         << foodStock[i];
+    if (foodStock[i] <= 5){
             cout<<" ** LOW STOCK ** ";
         }
         cout<<endl;
@@ -128,17 +128,17 @@ void updatePrice (){
     int number, newPrice;
     cout << "Enter food number : ";
     cin >> number;
-     if (number < 1 || number > foodCount){
-        cout << " Invalid food number. "<<endl;
-        return;
-     }
+    if (number < 1 || number > foodCount){
+    cout << " Invalid food number. "<<endl;
+    return;
+    }
 
     cout << "Enter new price: ";
     cin >> newPrice;
 
     if (newPrice < 0){
-        cout<<" Price cannot be negative. "<<endl;
-        return;
+    cout<<" Price cannot be negative. "<<endl;
+    return;
     }
 
     changePrice(&foodPrices[number - 1], newPrice);
@@ -155,7 +155,7 @@ void addStock() {
     cin >> number;
 
     if (number < 1 || number > foodCount) {
-        cout << "Invalid food number."<<endl;
+    cout << "Invalid food number."<<endl;
         return;
     }
     cout << "Enter quantity to add: ";
